@@ -41,6 +41,11 @@ Python | pandas | scikit-learn | LightGBM | CatBoost | XGBoost | matplotlib | Ju
 
 ---
 
+### Dataset
+This project uses `car_data.csv`, provided as part of the TripleTen Data Science 
+bootcamp (Sprint 15). The dataset is not included in this repository; only the 
+analysis notebook is shared.
+
 **Santiago Quintanilla** — Mechatronics Engineer | Data Science Student @ TripleTen
 LinkedIn: https://www.linkedin.com/in/santiago-quintanilla-zurita
 GitHub: https://github.com/borre3205
